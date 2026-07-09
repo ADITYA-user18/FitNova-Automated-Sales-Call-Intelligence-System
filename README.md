@@ -3,8 +3,24 @@
 > **Disclaimer**: This is a demo project created for a hackathon / take-home assignment. It is an independent prototype and is not officially affiliated with any real-world company named FitNova. All data and credentials used are strictly for demonstration purposes.
 
 ---
+# Demo Pages
 
-<!-- SPACE FOR SCREENSHOTS: Add your stunning UI screenshots here! -->
+<img width="1918" height="907" alt="image" src="https://github.com/user-attachments/assets/fb47e502-4173-43c6-b933-eb07f5e88b74" />
+
+
+<img width="1918" height="901" alt="image" src="https://github.com/user-attachments/assets/a80a7897-78ff-4b77-9fcd-8e32fc625f08" />
+
+
+<img width="1911" height="913" alt="image" src="https://github.com/user-attachments/assets/0c1e35b3-b271-4f31-9577-148fd1be8362" />
+
+
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/c760abf7-e297-4c52-85e9-b785ce60e786" />
+
+
+
+
+
+
 <br/><br/><br/>
 <!-- ========================================================= -->
 
